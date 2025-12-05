@@ -3,7 +3,6 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/junduck/no-slop/blob/main/README.md)
 [![zh-cn](https://img.shields.io/badge/lang-zh--cn-red.svg)](https://github.com/junduck/no-slop/blob/main/README.zh-cn.md)
 
-
 A coding standard designed to reduce sloppiness in AI coding agents and improve code quality across projects.
 
 ## Overview
@@ -30,8 +29,9 @@ The guidelines are built around these core principles:
 
 ### Cursor
 
-1. Create a file named `.cursorrules` in your project root.
-2. Copy the `agent.md` content to the file.
+1. Create folder named `.cursor/rules` in your project root.
+2. Copy the `agent.md` to the folder.
+3. Alternatively, Create `AGENTS.md` and copy `agent.md` content to the file.
 
 ### GitHub Copilot
 

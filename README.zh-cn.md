@@ -3,7 +3,6 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/junduck/no-slop/blob/main/README.md)
 [![zh-cn](https://img.shields.io/badge/lang-zh--cn-red.svg)](https://github.com/junduck/no-slop/blob/main/README.zh-cn.md)
 
-
 一个旨在减少 AI 编程代理马虎行为并提高项目代码质量的编码标准。
 
 ## 概述
@@ -30,8 +29,9 @@
 
 ### Cursor
 
-1. 在项目根目录中创建名为 `.cursorrules` 的文件。
-2. 将 `agent.zh-cn.md` 的内容复制到该文件中。
+1. 在项目根目录中创建名为 `.cursor/rules` 的文件夹。
+2. 将 `agent.md` 复制到该文件夹中。
+3. 或者，创建 `AGENTS.md` 并将 `agent.md` 内容复制到该文件中。
 
 ### GitHub Copilot
 
